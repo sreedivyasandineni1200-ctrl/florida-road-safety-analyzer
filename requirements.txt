@@ -1,0 +1,8 @@
+geopandas==0.14.3
+pandas==2.2.1
+numpy==1.26.4
+folium==0.16.0
+matplotlib==3.8.3
+seaborn==0.13.2
+requests==2.31.0
+shapely==2.0.3

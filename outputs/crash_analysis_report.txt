@@ -1,0 +1,17 @@
+============================================================
+FLORIDA ROAD SAFETY ANALYSIS REPORT
+Generated: 2026-03-10 13:23
+Data Source: FDOT State Safety Office
+============================================================
+
+Total Crashes Analyzed : 800
+Total Fatalities       : 16
+Total Injuries         : 318
+
+TOP 5 HIGH-RISK COUNTIES
+------------------------
+  ORANGE                  97 crashes  |  2 fatalities
+  HILLSBOROUGH            90 crashes  |  2 fatalities
+  POLK                    89 crashes  |  1 fatalities
+  PALM BEACH              87 crashes  |  2 fatalities
+  DUVAL                   80 crashes  |  2 fatalities

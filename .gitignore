@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Outputs (too large for git, generated on run)
+outputs/*.html
+outputs/*.png
+
+# Data cache
+data/*.csv
+data/*.json
+data/*.shp
+data/*.geojson
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
